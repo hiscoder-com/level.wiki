@@ -24,24 +24,37 @@ Translation method(s) inserted into step by step translation tool that simplify 
 ### Success Metrics
 *(How to measure success)*
 
- - OL teams have the opportunity to work stably on the site
- - All steps of the selected methods work stably
- - Members of OL teams can be trained on the method or review the training materials to refine the steps
- - Project coordinators can manage their projects
- - Conducting 2 OBS translations and 2 crash-test books
+ - Training of OLs get easier because training integrated into each steps 
+ - OLs work is comfortable, easy and fast online and offline  
+ - Management of projects get easier 
+ - Monitoring of project progress will be available and visible  
+ - Keywords defined by project become available for future checking 
+ - Less work for IT teams in merging the files, V-CANA does it for them 
+ - GL teams do successful book package harmonization 
+
 
 
 ### High Level Milestones
 *(Project start date, deadline, summary milestones dates, milestone measurements)*
 
-1. Ability to translate according to the CANA method, authorization, about steps, Menu, personal account, only text tools, light version of management (translation progress) | (v1.0.0) | summer 2022
-2. Adding translator tools (notepad, team`s pad, word book), audio tools | (v2.0.0) | autumn 2022
-3. Roles of users. Possibility of translation by inductive method | (v3.0.0) | winter 2023
-4. Education, gamification | (v4.0.0) | spring 2023
-5. Complete management | (v5.0.0) | summer 2023
-6. Ability to conduct level 2 and 3 inspections | (v6.0.0) | winter 2024
-7. Possibility of audio translation | (v7.0.0) | spring 2024
-8. Possibility of video translation | (v8.0.0) | summer 2024
+ [ ] Ability to translate according to the CANA method, authorization, about steps, Menu, personal account, only text tools| (v1.0.0) | october 2022 Accomplished
+Adding translator tools (notepad, team`s pad, project dictionary, blind draft, audio retelling) | (v1.1.0) | november 2022 Accomplished
+Editing verse and real-time viewing by the team  (v1.1.0) | november 2022 Accomplished
+Roles of users( coordinator, moderator, translator)| (v1.2.0) | winter 2023 Accomplished
+Export of the finished chapters and books from Bible, and stories from OBS | (v1.2.0) | winter 2023 Accomplished
+OBS translated added to V-CANA  | (v 1.3.0) | winter 2023 Accomplished
+Filling and editing the brief of project | (v 1.4.0) | winter 2023 Accomplished
+Project dashboard | (v1.5.0) | May 2023
+Community check | (v1.6.0) | summer 2023
+Reader for finished books  | (v1.7.0) | summer 2023
+Intranet version for local events. Separate V-CANA app | (v1.0.0) | summer 2023
+Light version of management | (v1.9.0) | autumn 2023
+Inductive translation | (v1.10.0) | autumn 2023
+Enhanced management (translation progress) | (v1.11.0) | winter 2024
+Level 2 and 3 checking| (v2.0.0) |
+Possibility of audio translation | (v3.0.0) | 
+Possibility of video translation (sign language). Separate V-CANA version | (v1.0.0) |
+Education, gamification | (v4.0.0) | 
 
 ### Actions & Deliverables
 *(actions required to reach a milestones or activities required to produce an output)*
