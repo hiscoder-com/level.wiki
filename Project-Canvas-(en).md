@@ -80,11 +80,13 @@ Translation method(s) inserted into step by step translation tool that simplify 
 *(Main participants and roles)*
 
  - Ruslan (PO)
- - Sher (PO, UI-designer)
- - Viktor (SM, Developer)
- - Alexander (Developer)
+ - Alexander (Dev,Team Lead)
+ - Viktor (Developer)
  - Timur (Developer)
  - Paul (Developer)
+ - Vlad (UI designer) 
+ - Denis (Developer) in future
+
 
 
 ### Critical Stakeholders
@@ -97,13 +99,14 @@ Translation method(s) inserted into step by step translation tool that simplify 
 ### Resources Required
 *(funding, external services)*
 
- - 
+ - Team of 3 senior developers
+ - UI designer 
+ - One frontend designer 
 
 ### Execution Constraints
 *(Dependencies, barriers)*
-
- - 
-
+ 
+ -
 
 ### Delivery Risks
 *(Unknowns)*
