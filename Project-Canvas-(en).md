@@ -33,11 +33,10 @@ Translation method(s) inserted into step by step translation tool that simplify 
  - GL teams do successful book package harmonization 
 
 
-
 ### High Level Milestones
 *(Project start date, deadline, summary milestones dates, milestone measurements)*
 
- [ ] Ability to translate according to the CANA method, authorization, about steps, Menu, personal account, only text tools| (v1.0.0) | october 2022 Accomplished
+- [ ] Ability to translate according to the CANA method, authorization, about steps, Menu, personal account, only text tools| (v1.0.0) | october 2022 Accomplished
 Adding translator tools (notepad, team`s pad, project dictionary, blind draft, audio retelling) | (v1.1.0) | november 2022 Accomplished
 Editing verse and real-time viewing by the team  (v1.1.0) | november 2022 Accomplished
 Roles of users( coordinator, moderator, translator)| (v1.2.0) | winter 2023 Accomplished
