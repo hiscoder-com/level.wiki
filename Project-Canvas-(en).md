@@ -1,24 +1,25 @@
 ### Purpose
 *(Goal of the project or why we are doing this)*
 
-More and more work is now moving online. Through V-CANA, we want to enable the world to translate the Bible and Bible content into their own language in the easiest, most accessible and fastest way possible.
+To help the CCBT movement to have easy and intuitive translation tools that work online and offline. 
+
+Translation method(s) inserted into step by step translation tool that simplify process and adoption. Also it helps to train,  manage and monitor projects in real time. 
 
 
 ### Scope
 *(What areas are covered, what areas are not)*
 
- - Online version
- - Several types of translation method:
-   - 2 types in first releases (CANA, inductive)
-   - possibility to add other methods
- - Cross-platform
- - Auto-sync
- - Multilingual
- - Translator materials (bookpackage) for work
- - Teaching the methodology
- - Knowledge testing system
- - Translation progress
- - Project management
+ - Management tool for translation projects 
+ - Translation teamwork in one place online or offline.
+ - Focused on translation method that integrated into step by step tool that guides translators through the work 
+ - Intranet version for local workshops (in future) 
+ - Monitoring and project status reporting system in real time 
+ - Constructor for any translation methods (in future) 
+ - Audio translation (in future)  
+ - Training guides (text and video) integrated into platform
+ - Team Translation Notes tool and database for each project 
+ - Team Keywords definition and database for each project  
+
 
 ### Success Metrics
 *(How to measure success)*
