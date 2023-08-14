@@ -43,9 +43,9 @@ Translation method(s) inserted into step by step translation tool that simplify 
 - [x] Export of the finished chapters and books from Bible, and stories from OBS | (v1.2.0) | winter 2023
 - [x] OBS translated added to V-CANA  | (v 1.3.0) | winter 2023
 - [x] Filling and editing the brief of project | (v 1.4.0) | winter 2023
-- [ ] Project dashboard | (v1.5.0) | May 2023
+- [x] Project dashboard | (v1.5.0) | May 2023
 - [ ] Community check | (v1.6.0) | summer 2023
-- [ ] Reader for finished books  | (v1.7.0) | summer 2023
+- [x] Reader for finished books  | (v1.7.0) | summer 2023
 - [ ] Intranet version for local events. Separate V-CANA app | (v1.0.0) | summer 2023
 - [ ] Light version of management | (v1.9.0) | autumn 2023
 - [ ] Inductive translation | (v1.10.0) | autumn 2023
