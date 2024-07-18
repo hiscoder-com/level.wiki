@@ -36,24 +36,26 @@ Translation method(s) inserted into step by step translation tool that simplify 
 ### High Level Milestones
 *(Project start date, deadline, summary milestones dates, milestone measurements)*
 
-- [x] Ability to translate according to the CANA method, authorization, about steps, Menu, personal account, only text tools| (v1.0.0) | october 2022
-- [x] Adding translator tools (notepad, team`s pad, project dictionary, blind draft, audio retelling) | (v1.1.0) | november 2022
-- [x] Editing verse and real-time viewing by the team  (v1.1.0) | november 2022 
-- [x] Roles of users( coordinator, moderator, translator)| (v1.2.0) | winter 2023
-- [x] Export of the finished chapters and books from Bible, and stories from OBS | (v1.2.0) | winter 2023
-- [x] OBS translated added to V-CANA  | (v 1.3.0) | winter 2023
-- [x] Filling and editing the brief of project | (v 1.4.0) | winter 2023
-- [x] Project dashboard | (v1.5.0) | May 2023
-- [ ] Community check | (v1.6.0) | summer 2023
-- [x] Reader for finished books  | (v1.7.0) | summer 2023
-- [x] Intranet version for local events. Separate V-CANA app | (v1.0.0) | autumn 2023
-- [ ] Light version of management | (v1.9.0) | autumn 2023
-- [x] Inductive translation | (v1.10.0) | spring 2023
-- [ ] Enhanced management (translation progress) | (v1.11.0) | winter 2024
-- [ ] Level 2 and 3 checking| (v2.0.0) |
-- [ ] Possibility of audio translation | (v3.0.0) | 
-- [ ] Possibility of video translation (sign language). Separate V-CANA version | (v4.0.0) |
-- [ ] Education, gamification | (v5.0.0) | 
+- [x] Ability to translate according to the CANA method, authorization, about steps, Menu, personal account, only text tools| (v0.1.0) | october 2022
+- [x] Adding translator tools (notepad, team`s pad, project dictionary, blind draft, audio retelling) | (v0.1.0) | november 2022
+- [x] Editing verse and real-time viewing by the team  (v0.1.0) | november 2022 
+- [x] Roles of users( coordinator, moderator, translator)| (v0.1.0) | winter 2023
+- [x] Export of the finished chapters and books from Bible, and stories from OBS | (v0.1.0) | winter 2023
+- [x] OBS translated added to V-CANA  | (v0.1.0) | winter 2023
+- [x] Filling and editing the brief of project | (v0.1.0) | winter 2023
+- [x] Project dashboard | (v0.1.0) | May 2023
+- [x] Reader for finished books  | (v0.3.0) | summer 2023
+- [x] Intranet version for local events. Separate V-CANA app | (v0.4.0) | autumn 2023
+- [x] Editing steps description | (v0.4.0) | autumn 2023
+- [x] Editing steps description | (v0.4.0) | autumn 2023
+- [ ] Offline desktop version | (v1.0.0) | autumn 2024
+- [ ] Community check integration | (v2.0.0) | autumn 2024
+- [ ] Light version of management | (v2.1.0) | 2025
+- [ ] Enhanced management (translation progress) | (v2.2.0) | 2025
+- [ ] Level 2 and 3 checking| (v2.3.0) | 2025
+- [ ] Possibility of audio translation | (v3.0.0) | 2026
+- [ ] Possibility of video translation (sign language). Separate V-CANA version | (v4.0.0) | 2027
+- [ ] Education, gamification | (v5.0.0) | 2028
 
 ### Actions & Deliverables
 *(actions required to reach a milestones or activities required to produce an output)*
@@ -81,12 +83,9 @@ Translation method(s) inserted into step by step translation tool that simplify 
 
  - Ruslan (PO)
  - Alexander (Dev,Team Lead)
- - Viktor (Developer)
- - Timur (Developer)
  - Paul (Developer)
  - Vlad (UI designer) 
- - Denis (Developer) in future
-
+ 
 
 
 ### Critical Stakeholders
