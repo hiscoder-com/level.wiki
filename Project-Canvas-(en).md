@@ -46,14 +46,14 @@ Translation method(s) inserted into step by step translation tool that simplify 
 - [x] Project dashboard | (v1.5.0) | May 2023
 - [ ] Community check | (v1.6.0) | summer 2023
 - [x] Reader for finished books  | (v1.7.0) | summer 2023
-- [ ] Intranet version for local events. Separate V-CANA app | (v1.0.0) | summer 2023
+- [x] Intranet version for local events. Separate V-CANA app | (v1.0.0) | autumn 2023
 - [ ] Light version of management | (v1.9.0) | autumn 2023
-- [ ] Inductive translation | (v1.10.0) | autumn 2023
+- [x] Inductive translation | (v1.10.0) | spring 2023
 - [ ] Enhanced management (translation progress) | (v1.11.0) | winter 2024
 - [ ] Level 2 and 3 checking| (v2.0.0) |
 - [ ] Possibility of audio translation | (v3.0.0) | 
-- [ ] Possibility of video translation (sign language). Separate V-CANA version | (v1.0.0) |
-- [ ] Education, gamification | (v4.0.0) | 
+- [ ] Possibility of video translation (sign language). Separate V-CANA version | (v4.0.0) |
+- [ ] Education, gamification | (v5.0.0) | 
 
 ### Actions & Deliverables
 *(actions required to reach a milestones or activities required to produce an output)*
