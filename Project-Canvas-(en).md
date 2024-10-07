@@ -29,7 +29,7 @@ Translation method(s) inserted into step by step translation tool that simplify 
  - Management of projects get easier 
  - Monitoring of project progress will be available and visible  
  - Keywords defined by project become available for future checking 
- - Less work for IT teams in merging the files, V-CANA does it for them 
+ - Less work for IT teams in merging the files, LEVEL does it for them 
  - GL teams do successful book package harmonization 
 
 
@@ -41,21 +41,30 @@ Translation method(s) inserted into step by step translation tool that simplify 
 - [x] Editing verse and real-time viewing by the team  (v0.1.0) | november 2022 
 - [x] Roles of users( coordinator, moderator, translator)| (v0.1.0) | winter 2023
 - [x] Export of the finished chapters and books from Bible, and stories from OBS | (v0.1.0) | winter 2023
-- [x] OBS translated added to V-CANA  | (v0.1.0) | winter 2023
+- [x] OBS translated added to LEVEL  | (v0.1.0) | winter 2023
 - [x] Filling and editing the brief of project | (v0.1.0) | winter 2023
 - [x] Project dashboard | (v0.1.0) | May 2023
 - [x] Reader for finished books  | (v0.3.0) | summer 2023
-- [x] Intranet version for local events. Separate V-CANA app | (v0.4.0) | autumn 2023
+- [x] Intranet version for local events. Separate LEVEL app | (v0.4.0) | autumn 2023
 - [x] Editing steps description | (v0.4.0) | autumn 2023
 - [x] Editing steps description | (v0.4.0) | autumn 2023
-- [ ] Offline desktop version | (v1.0.0) | autumn 2024
-- [ ] Community check integration | (v2.0.0) | autumn 2024
-- [ ] Light version of management | (v2.1.0) | 2025
-- [ ] Enhanced management (translation progress) | (v2.2.0) | 2025
-- [ ] Level 2 and 3 checking| (v2.3.0) | 2025
-- [ ] Possibility of audio translation | (v3.0.0) | 2026
-- [ ] Possibility of video translation (sign language). Separate V-CANA version | (v4.0.0) | 2027
-- [ ] Education, gamification | (v5.0.0) | 2028
+- [ ] GL Bookpackage Translation version | (v2.0.0) | autumn 2024
+- [ ] Translational Academy in LEVEL | (v2.1.0) | autumn 2024
+- [ ] Account synchronization (desktop & online) - test | (v2.2.0) | autumn 2024
+- [ ] Sidebar, upbar (desktop, then online) | (v2.3.0) | autumn 2024
+- [ ] Community audio | (v2.4.0) | autumn 2024
+- [ ] Online version improvement & gathering feedback of users | (v2.5.0) | autumn 2024
+- [ ] Intranet version improvement & gathering feedback of users | (v2.6.0) | 2025
+- [ ] Community check (v1.0.0) | (v2.7.0) | 2025
+- [ ] Offline desktop version launch (Alpha v1.0.0) | (v2.8.0) | 2025
+- [ ] Arabic languages support | (v2.9.0) | 2025
+- [ ] LEVEL website in several GLS | (v3.0.0) | 2025
+- [ ] Migration of projects (online to desktop or intranet and back) | (v3.1.0) | 2025
+- [ ] Level 2 and 3 checking | (v3.2.0) | 2025
+- [ ] AI draft checking (following trends) | (v3.3.0) | 2025
+- [ ] Keywords and Translation Memory (TM) for languages | (v3.4.0) | 2025
+- [ ] Enhanced management (translation progress) online/intranet | (v3.5.0) | 2025
+
 
 ### Actions & Deliverables
 *(actions required to reach a milestones or activities required to produce an output)*
