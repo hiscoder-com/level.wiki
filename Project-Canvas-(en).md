@@ -64,6 +64,10 @@ Translation method(s) inserted into step by step translation tool that simplify 
 - [ ] AI draft checking (following trends) | (v3.3.0) | 2025
 - [ ] Keywords and Translation Memory (TM) for languages | (v3.4.0) | 2025
 - [ ] Enhanced management (translation progress) online/intranet | (v3.5.0) | 2025
+- [ ] Customizable methods simplified for non-programmers | (v3.0.0) | 2026-27
+- [ ] Oral translation ready for any method | (v3.0.0) | 2026-27
+- [ ] Video translation (sign language). Separate V-CANA version | (v4.0.0) | 2026-27
+
 
 
 ### Actions & Deliverables
